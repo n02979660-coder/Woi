@@ -1,0 +1,2 @@
+# Woi
+Hai gw Afgan 
